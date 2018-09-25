@@ -16,3 +16,4 @@ Options -
         STYLE is prefixed with ‘posix-’, STYLE takes effect only outside the POSIX locale.
 -t: sort by modification time.
 -T: tab columns assume tab stops at each COLS instead of 8.
+-u: with -lt: sort by, and show, access time with -l: show access time and sort by name otherwise: sort by access time.
